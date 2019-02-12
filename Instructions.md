@@ -3,7 +3,7 @@
 
 1. The first step is to get the movable.sed.  This can be done using [bruteforcemovable](http://bruteforcemovable.com).
 1. Once you have the movable.sed, you need to get a DSiWare application. This is needed as a donor dsiware and will not be affected by this method. Use one of the following methods to do this:
-   * Use [DSiWare Dumper](https://github.com/MechanicalDragon0687/DSiWare_Dumper/releases) to dump DS Internet app (requires homebrew access)
+   * Use [DSiWare Dumper](https://github.com/MechanicalDragon0687/DSiWare_Dumper/releases) to dump a system DSiWare app (requires homebrew access)
      * The DSiWare bin will be in `SD:/` (SD root)
    * Install any DSiWare from eShop (to include any you previously purchased).
      >* USA and JPN have free DSiWare.
