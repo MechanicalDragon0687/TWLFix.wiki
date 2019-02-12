@@ -11,7 +11,8 @@
         * The DSiWare bin will be in `SD:/Nintendo 3DS/ID0/ID1/Nintendo DSiWare/`
 1. Download the release from this Repo, put the movable.sed and dsiware.bin into the folder with the exe.
 1. Drag the dsiware onto the exe.
-    * this will create a bunch of broken dsiware
+    * This will create a bunch of broken dsiware
+    * This tool creates both o3ds and n3ds TWL Firm, only copy `00000102.bin` (o3ds) or `20000102.bin` (n3ds) but not both.
 1. Copy the DSiWare to `SD:/Nintendo 3ds/ID0/ID1/Nintendo DSiWare/`
 1. With the SD in the system:
     * Open `Settings->Data Management->DSiWare`
