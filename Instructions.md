@@ -17,7 +17,7 @@
     * This will create a bunch of broken dsiwares
     * This tool creates both o3ds and n3ds TWL Firm, only copy `00000102.bin` (o3ds) or `20000102.bin` (n3ds) but not both.
 1. Copy the DSiWares to `SD:/Nintendo 3ds/ID0/ID1/Nintendo DSiWare/`
-          >* ID0 and ID1 are random looking named folders. They have 32 letters/numbers as names.
+ >* ID0 and ID1 are random looking named folders. They have 32 letters/numbers as names.
 1. With the SD in the system:
     * Open `Settings->Data Management->DSiWare`
     * Click `SD` at the top
