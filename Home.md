@@ -4,3 +4,4 @@ When you try to restore a DSiWare with the TID of a 3ds app, the system will att
 
 For our purposes this allows us to target the broken TWL Firm. The system will uninstall the app. During the next sleep, the system will look for the missing system title and redownload and install it.
 
+[[Continue to Instructions|Instructions]]
