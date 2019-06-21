@@ -23,8 +23,8 @@
     * Click `SD` at the top
     * Click each of the DSiWare Applications and click Copy
       * These will all fail to install
-1. Make sure the internet is connected on the system.
 1. Reboot the system.
+1. Make sure the internet is connected on the system.
 1. Open Settings->More Settings->Update System
     * This will reinstall all those TWL apps.
 1. After updating, the system will need to be restarted.
