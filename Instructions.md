@@ -12,8 +12,8 @@
      * Click Copy
         * The DSiWare bin will be in `SD:/Nintendo 3DS/ID0/ID1/Nintendo DSiWare/`
           >* ID0 and ID1 are random looking named folders. They have 32 letters/numbers as names.
-1. Download the release from this Repo, put the movable.sed and dsiware.bin into the folder with the exe.
-1. Drag the dsiware onto the exe.
+1. go to [TWLFix Tool Online](https://3ds.hobbyist.dev/tools/twlfix.php)
+1. upload the dsiware and movable.sed
     * This will create a bunch of broken dsiwares
     * This tool creates both o3ds and n3ds TWL Firm, only copy `00000102.bin` (o3ds) or `20000102.bin` (n3ds) but not both.
 1. Copy the DSiWares to `SD:/Nintendo 3ds/ID0/ID1/Nintendo DSiWare/`
@@ -24,10 +24,7 @@
     * Click each of the DSiWare Applications and click Copy
       * These will all fail to install
 1. Make sure the internet is connected on the system.
-1. Set the time 1 day forward.
-    * Open `Settings->Other Settings->Date & Time->Todays Date`
-    * Increase the date by 1 day.
 1. Reboot the system.
-1. Put the system to sleep and wait 5 minutes. 
-1. When the notification light is blue, wake the system and accept the update.
-    * if the notification indicator does not turn blue, change the date/time to 1 day in the future and try again
+1. Open Settings->More Settings->Update System
+    * This will reinstall all those TWL apps.
+1. After updating, the system will need to be restarted.
