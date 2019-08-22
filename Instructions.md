@@ -1,6 +1,6 @@
 ## Lets Fix TWL:
-### If the system is not currently up to date, update it. This may resolve the issue without having to follow these steps.
-
+### - If the system is not currently up to date, update it. This may resolve the issue without having to follow these steps.
+### - If you already have CFW, see [TWLFix-CFW](https://github.com/MechanicalDragon0687/TWLFix-CFW/releases) instead
 1. The first step is to get the movable.sed.  This can be done using [bruteforcemovable](http://bruteforcemovable.com).
 1. Once you have the movable.sed, you need to get a DSiWare application. This is needed as a donor dsiware and will not be affected by this method. Use one of the following methods to do this:
    * Use [DSiWare Dumper](https://github.com/MechanicalDragon0687/DSiWare_Dumper/releases) to dump a system DSiWare app (requires homebrew access)
